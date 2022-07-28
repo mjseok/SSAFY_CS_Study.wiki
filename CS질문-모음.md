@@ -1,4 +1,4 @@
-# 💡 운영체제, 자료구조
+# 💡 알고리즘, 자료구조
 - Array vs Linked List
 - Stack and Queue
 - Tree
@@ -25,8 +25,6 @@
   - Minimum Spanning Tree
     - Kruskal algorithm
     - Prim algorithm
-
-# 💡 알고리즘
 # 💡 네트워크
 - GET, POST 방식의 차이점
 - TCP 3-way-handshake
