@@ -25,5 +25,9 @@ TCP는 ~~~
 UDP는 ~~~
 
 ```
-
+1. 각자 자신의 이름으로 branch를 만든다. 
+2. 공부한 내용을 자신의 이름 branch에 commit, push한다.
+3. PR(pull request)을 날린다.
+4. 다른 팀원들은 comment로 해당 질문에 대한 n줄 답변을 단다.
+5. 모두가 답변을 달면 main에 merge를 한다.(석민지가)
 
