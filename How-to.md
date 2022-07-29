@@ -25,6 +25,7 @@ TCP는 ~~~
 UDP는 ~~~
 
 ```
+- 질문에 대한 n줄 답변
 1. 각자 자신의 이름으로 branch를 만든다. 
 2. 공부한 내용을 자신의 이름 branch에 commit, push한다.
 3. PR(pull request)을 날린다.
