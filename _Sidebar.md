@@ -6,7 +6,7 @@
 
 ## 📝 오프만남
 - [1주차](https://github.com/mjseok/SSAFY_CS_Study/wiki/%EB%B3%B4%EA%B3%A0%EC%84%9C(0801~0807))
-- [10월]()
+- [10월](https://github.com/mjseok/SSAFY_CS_Study/wiki/10%EC%9B%94)
 
 
 ## 📚 Reference
